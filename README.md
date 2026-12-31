@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Vishnu R Chandran 👋
 
-<!--
-**vishnur-chandran/vishnur-chandran** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full Stack Developer | ASP.NET Core, C#, React, SQL Server | FinTech | 5+ Years**
 
-Here are some ideas to get you started:
+Based in Kochi, Kerala, India. I build web applications with .NET / ASP.NET Core and C# on the backend, React on the frontend, and SQL Server for data.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+- **Backend:** .NET, ASP.NET Core, C#, Web API
+- **Frontend:** React, JavaScript, HTML, CSS
+- **Database:** SQL Server, T-SQL
+- **Domain:** FinTech
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/vishnu-r-chandran-2227551a3
+- GitHub: https://github.com/vishnur-chandran
